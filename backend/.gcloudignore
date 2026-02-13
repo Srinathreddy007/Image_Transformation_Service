@@ -1,0 +1,20 @@
+# Virtual environments — dependencies are installed from requirements.txt on App Engine
+.venv/
+venv/
+
+# Local dev files
+.env
+.git/
+.gitignore
+__pycache__/
+*.pyc
+
+# Upload registry (local dev only)
+uploads/
+
+# Tests
+tests/
+
+# IDE
+.vscode/
+.idea/
